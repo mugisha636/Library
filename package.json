@@ -4,7 +4,7 @@
   "description": "library management system thwt helps to manage books and users",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon node app.js"
+    "start": "node init && nodemon node app.js"
   },
   "repository": {
     "type": "git",
